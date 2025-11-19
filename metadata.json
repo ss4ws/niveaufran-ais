@@ -1,0 +1,7 @@
+{
+  "name": "NiveauFrançais",
+  "description": "A French language learning tool that adapts text difficulty to specific CEFR proficiency levels.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
